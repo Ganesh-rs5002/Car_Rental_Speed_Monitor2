@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase / secrets
+serviceAccountKey.json
+**/serviceAccountKey.json
+google-services.json
+
+# Logs
+*.log
